@@ -1,0 +1,36 @@
+
+.card {
+    .card-header{padding: 8px 15px;}
+    
+    .card-img {
+        width: 100%;
+        padding-bottom: 56.25%;
+        border-radius: 0;
+        overflow: hidden;
+        position: relative;
+
+        img {
+            height: auto;
+            width: 101%;
+            border-radius: 0;
+            @include center-both;
+        }
+    }
+
+    .card-body {
+        padding:15px;
+    }
+
+    .card-title {        
+        font-size: 32px;
+    }
+
+    .card-text {
+        font-size: 18px;
+    }
+
+    .card-meta {
+        @include roboto-regular;
+        text-transform: uppercase;
+    }
+}

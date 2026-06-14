@@ -1,0 +1,85 @@
+// Dynamically created grays
+// *********************************************************************
+$base-gray: #222222;
+$interations: 8;
+$strength: 10;
+
+@for $i from 0 through $interations {
+	.gray-#{$i * 10} {
+		color: lighten($base-gray, $i * $strength);
+	}
+}
+
+// Colors
+// *********************************************************************
+$colors: (
+
+	gray: (
+		ultralight: #eeeeee,
+		extralight: #d5d5d5,
+		light: #bbbbbb,
+		lightmedium: #a2a2a2,
+		medium: #888888,
+		darkmedium: #6f6f6f,
+		dark: #555555,
+		extradark: #3c3c3c,
+		ultradark: #222222,
+	),
+
+	bw: (
+		white: #ffffff,
+		black: #000000
+	),
+);
+
+@mixin color-modifiers($attribute: 'color', $prefix: '-', $separator: '-') {
+	@each $name, $color in $colors {
+		&#{$prefix}#{"" + $name} {
+			@each $tone, $hex in $color {
+				&#{$separator}#{"" + $tone} {
+					#{$attribute}: $hex !important;
+				}
+			}
+		}
+	}
+}
+
+.text {
+	@include color-modifiers;
+}
+
+// Backgrounds
+// *********************************************************************
+@mixin background-modifiers($attribute: 'background', $prefix: '-', $separator: '-') {
+	@each $name, $background in $colors {
+		&#{$prefix}#{"" + $name} {
+			@each $tone, $hex in $background {
+				&#{$separator}#{"" + $tone} {
+					#{$attribute}: $hex;
+				}
+			}
+		}
+	}
+}
+
+.bg {
+	@include background-modifiers;
+}
+
+// Borders
+// *********************************************************************
+@mixin border-modifiers($attribute: 'border-color', $prefix: '-', $separator: '-') {
+	@each $name, $border in $colors {
+		&#{$prefix}#{"" + $name} {
+			@each $tone, $hex in $border {
+				&#{$separator}#{"" + $tone} {
+					#{$attribute}: $hex !important;
+				}
+			}
+		}
+	}
+}
+
+.border {
+	@include border-modifiers;
+}

@@ -1,0 +1,42 @@
+
+#eapps-instagram-feed-1 {
+    overflow: visible !important;
+}
+
+.eapps-instagram-feed-container {
+
+    .eapps-instagram-feed-posts-view {
+        -ms-flex-pack: justify !important;
+        justify-content: space-between !important;
+
+        > div:nth-child(2) {
+            margin-top: rem(360) !important;
+        }
+
+        > div:nth-child(3) {
+            margin-top: rem(-230) !important;
+        }
+    }
+    
+    .eapps-instagram-feed-posts-item {
+        width: calc(50% - 30px) !important;
+        border: none !important;
+        overflow: visible !important;
+    }
+
+    .eapps-instagram-feed-posts-item-instagram-link {
+        margin-left: 0;
+    }
+
+    .eapps-instagram-feed-posts-item-content {
+        margin: rem(20) 0 0 0 !important;
+    }
+
+    .eapps-instagram-feed-posts-item-image-wrapper {
+        @include shadow;
+    }
+
+    .eapps-instagram-feed-posts-item-text {
+        color: $gray-ultradark !important;
+    }
+}

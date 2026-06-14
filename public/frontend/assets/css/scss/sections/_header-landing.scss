@@ -1,0 +1,102 @@
+
+header {
+    position: relative;
+    z-index: 10000;
+    background: #67d9b7 url("../images/header-bg.jpg") no-repeat center bottom/cover;
+    padding-bottom: 0px;
+    border: none;
+    .container{position: relative; z-index: 100;}     
+}
+
+header{display: inline-block; width: 100%;
+.landing-menu { padding-top: 20px; background: #fff; position: fixed; width: 100%; left: 0px; top: 0px;z-index: 1000000000;
+    box-shadow: 0 5px 10px rgba(0, 9, 128, 0.035), 0 7px 18px rgba(0, 9, 128, 0.05);
+    transition: box-shadow 0.35s ease-out, background-color 0.35s ease-out;
+    ul{list-style: none; margin: 0px; padding: 0px;
+        @media (max-width:991px){
+        background: #67d9b7
+        }
+        li{display: inline-block; @include roboto-regular;
+            font-size: 14px;
+            @media (max-width:991px){
+                border-bottom: 1px #87e7ca solid;
+                padding: 8px 0px; margin: 0px;
+                a{width:100%; display: inline-block; margin: 0px!important;}
+            }
+    a {
+        margin: 0 rem(10);
+        text-decoration: none;        
+        position: relative;
+        color: #333;
+        transform: perspective(1px) translateZ(0);
+        transition: all 0.3s ease-in-out;
+        &.download-btn{color: #fff; padding:10px 30px; border-radius: 30px; width:auto; background: #67d9b7 url("../images/header-bg.jpg") no-repeat center top/cover;
+        &:hover{color: #FB6421}
+        }
+         &.download-btn::after{display: none}
+        &::after {
+            content: "";
+            height: rem(1);
+            width: calc(100% + 6px);
+            background: $gray-ultradark;
+            position: absolute;
+            top: calc(100% + 3px);
+            bottom: 0;
+            left: rem(-3);
+            right: 0;
+            transform: scaleX(0);
+            transform-origin: 50%;
+            transition: transform 0.15s $google;
+        }
+
+        &:hover{color:#35D3A4;}
+    }
+}
+}
+.header-brand {
+    width: rem(150);
+    margin-right: rem(20);
+
+    a {
+        width: 100%;
+        display: block;
+        position: relative;
+
+        img {
+            height: auto;
+            width: 100%;
+            position: absolute;
+            top: -23px; left: 0px;
+            opacity: 0;
+            transition: all 0.3s ease-in-out;
+            &.logo-new{opacity: 1;}
+        }
+        
+    }
+}
+.navbar-toggler{background: #67d9b7; position: relative;top: -10px;}
+
+&.transparent{background:none; box-shadow: none;
+ul{
+    li{
+        a{color:#fff;
+            &.download-btn{color: #5660fb; background: #fff;}
+            &:hover{color: #FB6421}
+        }
+    }
+}
+// .logo-default{opacity: 1;}
+// .logo-new{opacity: 0;}
+.header-brand{
+    a{
+        img{
+            &.logo-default{opacity: 1;}
+            &.logo-new{opacity:0;}
+        }
+    }
+}
+}
+
+
+}
+}

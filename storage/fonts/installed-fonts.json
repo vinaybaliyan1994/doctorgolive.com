@@ -1,0 +1,8 @@
+{
+    "notosans": {
+        "normal": "NotoSans-Regular.ttf",
+        "bold": "NotoSans-Bold.ttf",
+        "italic": "NotoSans-Italic.ttf",
+        "bold_italic": "NotoSans-BoldItalic.ttf"
+    }
+}

@@ -1,0 +1,111 @@
+
+label {
+    margin: 0;
+}
+
+// Bootstrap select
+// ==========================================
+.bootstrap-select > .dropdown-toggle,
+.bootstrap-select > .dropdown-toggle:active,
+.bootstrap-select > .dropdown-toggle:focus,
+.bootstrap-select > .dropdown-toggle:hover {
+    height: rem(50);
+    padding: 0;
+    background: none;
+    border-color: transparent;
+    border-bottom: rem(1) solid $gray-lightmedium;
+    border-radius: 0;
+    color: $gray-ultradark !important;
+    @include roboto-regular;
+    font-size: 18px;
+    line-height: rem(50);
+
+    &:focus {
+        outline: none !important;
+        outline-width: 0.0625rem !important;
+        outline-style: dotted !important;
+    }
+}
+
+.bootstrap-select .dropdown-toggle::after {
+    height: rem(13);
+    width: rem(13);
+    margin: 0;
+    background: transparent url(../images/svg/icon-angle-down-grey.svg) no-repeat center center;
+    background-size: 100%;
+    border: none;
+    vertical-align: 0;
+    position: absolute;
+    top: rem(19);
+    right: 0;
+}
+
+.bootstrap-select.show .dropdown-toggle::after {
+    transform: rotate(180deg);
+}
+
+.bootstrap-select .dropdown-menu {
+    margin: rem(-1) 0 0 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    @include shadow;
+    font-size: 16px;
+
+    li {
+        margin: 0;
+        padding: 0;
+
+        a.dropdown-item {
+            padding: rem(6) rem(10);
+            background: white;
+            color: $gray-ultradark;
+            text-decoration: none;
+            white-space: normal;
+            display: block;
+            @include trans-pr(all);
+
+            @include hover {
+
+                &:hover {
+                    background: $gray-dark;
+                    color: white;
+                }
+            }
+
+            &:focus {
+                background: $gray-dark;
+                color: white;
+            }
+        }
+
+        &.active a {
+            background: $gray-dark;
+            color: white;
+        }
+    }
+}
+
+.btn-light:not(:disabled):not(.disabled):active,
+.btn-light:not(:disabled):not(.disabled).active,
+.show > .btn-light.dropdown-toggle {
+    background: none;
+    border: rem(1) solid transparent;
+    border-bottom: rem(1) solid $gray-lightmedium;
+}
+
+.header-form {
+
+    .bootstrap-select > .dropdown-toggle,
+    .bootstrap-select > .dropdown-toggle:active,
+    .bootstrap-select > .dropdown-toggle:focus,
+    .bootstrap-select > .dropdown-toggle:hover {
+        height: rem(55);
+        font-size: 20px;
+        line-height: rem(55);
+    }
+
+    .bootstrap-select .dropdown-toggle::after {
+        top: rem(22);
+    }
+}

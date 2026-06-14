@@ -1,0 +1,69 @@
+.slider-section{margin-top: -140px;
+.slider-outer{display:block; width: 100%; position: relative; overflow-x: hidden}
+.bottom-form{margin-top: 30px}
+}
+.welcome-section{padding: 70px 0px;}
+.icons{width:100%; padding: 0px; margin-bottom: 25px; float: left;
+li{list-style: none; float: left; width: 50%; margin-bottom: 10px;
+img{margin-right: 10px; width:24px; display: inline-block } 
+}
+}
+.availability-section{padding:50px 0px 0 0;}
+.cont-sec{padding: 30px;}
+.left-nav .nav-link{border-bottom:1px #e3e3e3 solid; font-size: 20px; color:#222222; padding: 15px; transition: all 0.3s ease-in-out; border-radius: 0px;
+    &.active{
+        color: #000; font-weight: bold; background: none; border-bottom:1px #a79f9f solid;
+    }
+    &:hover{
+        font-weight: bold; color: #000;
+    }
+}
+.list-grid{float:right; list-style: none; margin-top:-70px;
+li{display: inline-block; margin-left:10px;}
+}
+.slider-outer img{display: inline-block;}
+
+/********************* Hotel (Baltimore) Slider *******************/
+#carousel{ img {
+  display: block;
+  float: left;
+  margin:0 10px;
+}
+}
+#prev
++ #next {
+  background-color: rgba(0, 0, 0, 0.7);
+  display: block;
+  height: 566px;
+  width: 50%;
+  top: 0;
+  position: absolute;
+  &:hover{background-color: #000;
+    background-color: rgba(0, 0, 0, 0.8);}
+}
+
+#prev {
+  left: -608px;
+}
+#next {
+  right: -608px;
+}
+#pager {
+  margin-left: -470px;
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+a {
+  border: 2px solid #fff;
+  border-radius: 10px;
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 5px 0 0;
+  &:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+  &.selected{background-color: #fff;}
+  span {display: none;}
+}
+}

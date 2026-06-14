@@ -1,0 +1,196 @@
+.header-top{background: #eeeeee; padding: 8px 0px;
+    .top-number{color: #fb6421;  font-size: 16px; font-weight: bold; margin-top: 5px; line-height: 38px;
+        @media (max-width:767px){
+           line-height: 18px;
+        }
+        i{transform: rotate(0deg); font-size: 12px;}
+    }
+   
+}
+.header-bottom{
+    background: #fff;
+    border-bottom: 1px #ebebeb solid;
+    transition: all 0.3s ease-in-out;
+    
+}
+
+.top-nav{list-style: none; margin: 0px;margin-top: 10px;
+    @media (max-width:767px){
+        padding: 0px;
+        margin-top: 10px;
+    }    
+    li{font-size: 12px; display: inline-block; margin-right: 15px;
+        @media (max-width:767px){
+        margin-right: 5px;
+        }
+        
+    a{color: #000000; text-decoration: none; transition: all 0.3s ease-in-out;
+        &:hover{color:#fb6421;}
+   
+}
+&.new{
+    a{background: #37d1a3;
+        background-image: -webkit-linear-gradient(to bottom right, #37d1a3, #4fb857);
+        background-image: -moz-linear-gradient(to bottom right, #37d1a3, #4fb857);
+        background-image: -ms-linear-gradient(to bottom right, #37d1a3, #4fb857);
+        background-image: -o-linear-gradient(to bottom right, #37d1a3, #4fb857);
+        background-image: linear-gradient(to bottom right, #37d1a3, #4fb857);
+        padding: 5px 12px; border-radius: 5px; color: #fff;}
+}
+    }
+}
+
+.main-menu{margin-top: 0px; padding: 15px 0px;
+    .top-nav{
+        li{
+            @media (max-width:767px){
+                border-bottom: 1px #87e7ca solid;
+                padding: 8px 0px; margin: 0px;
+                a{width:100%; display: inline-block; margin: 0px!important;}
+            }
+        }
+    }
+}
+
+
+.home-banner{padding-top: 0px;    
+    z-index: 1000;
+    background:url("../images/home-banner.jpg") no-repeat center bottom/cover; height: calc(100vh - 111px); position: relative;
+
+@media (max-width:767px){
+    height:auto;
+    padding: 20px 0px;
+}
+}
+
+header {
+    position: relative;
+    z-index: 1000;
+    background: #67d9b7 url("../images/header-bg.jpg") no-repeat center bottom/cover;
+    // background: #8de09f;
+    // border-radius: 0 0 100% 100%;
+    padding-bottom: 0px;
+    border: none;
+
+    // adcetera updated 2019-05-11
+    // &:after{
+    //     // background: url("../images/header-bg-bottom.png") no-repeat 0 0;
+    //     height: 315px; width: 100%; position: absolute; bottom: 0px; left: 0px; content: "";
+    // }
+    .container{position: relative; z-index: 100;}
+    .header-brand-nav-container {
+        width: auto;
+        padding: 15px 0;
+        background: transparent;
+        box-shadow: none;
+        position: relative;
+        top: auto;
+        left: auto;
+        @include zindex(2);
+        will-change: transform;
+        transition: transform 0.5s $easeOutExpo,
+                    width 0.15s $easeOutExpo,
+                    background 0.15s $easeOutExpo;
+
+        .btn-primary {
+            display: none;
+            position: absolute;
+            top: rem(26);
+            right: rem(30);
+            z-index: -1;
+        }
+
+        &.up {
+            transform: translateY(-100%);
+        }
+
+        &.down:not(.headroom--top) {
+            width: 100vw;
+            padding: rem(20) rem(15);
+            background: white;
+            box-shadow: 0 rem(-15) rem(30) rgba(black, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            transform: translateY(0%);
+
+            .btn-primary {
+                display: block;
+                z-index: 1;
+            }
+        }
+    }
+
+    .header-brand {
+        width: rem(150);
+        margin-right: rem(20);
+
+        a {
+            width: 100%;
+            display: block;
+
+            img {
+                height: auto;
+                width: 100%;
+            }
+        }
+    }
+
+    .header-form {
+        margin: rem(-100) 0 0 0;
+        @include zindex(1);
+
+        a {
+            font-weight: 600;
+        }
+
+        // adcetera added 2019-05-11
+        .rlh-homepage-top {
+            width: 100%;
+        }
+    }
+
+    .header-hero-image-video {
+        height: 100vh;
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+
+        video {
+            height: 101%;
+            width: auto;
+            @include center-both;
+        }
+    }
+}
+
+// adcetera added 2019-05-11
+header:not(.front) {
+
+    .col-12 {
+        height: rem(102);
+    }
+
+    .header-brand-nav-container {
+
+        .btn-primary {
+            display: block;
+            position: absolute;
+            top: rem(26);
+            right: rem(-2);
+            z-index: -1;
+        }
+
+        &.down:not(.headroom--top) {
+
+            .btn-primary {
+                display: block;
+                right: rem(30);
+                z-index: 1;
+            }
+        }
+    }
+}
+
+
+.header-fix{position: fixed; left: 0px; top: 0px; width: 100%; z-index: 100;}

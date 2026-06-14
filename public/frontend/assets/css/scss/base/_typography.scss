@@ -1,0 +1,56 @@
+$font-roboto: 'Roboto', Arial, sans-serif;
+
+// Roboto Thin
+@mixin roboto-thin {
+	font-family: $font-roboto;
+	font-weight: 100;
+}
+
+@mixin roboto-thin-italic {
+    @include roboto-thin;
+    font-style: italic;
+}
+
+// Roboto Light
+@mixin roboto-light {
+	font-family: $font-roboto;
+	font-weight: 300;
+}
+
+@mixin roboto-light-italic {
+    @include roboto-light;
+    font-style: italic;
+}
+
+// Roboto Regular
+@mixin roboto-regular {
+	font-family: $font-roboto;
+    font-weight: 400;
+}
+
+@mixin roboto-regular-italic {
+    @include roboto-regular;
+    font-style: italic;
+}
+
+// Roboto Medium
+@mixin roboto-medium {
+	font-family: $font-roboto;
+	font-weight: 500;
+}
+
+@mixin roboto-medium-italic {
+    @include roboto-medium;
+    font-style: italic;
+}
+
+// Roboto Bold
+@mixin roboto-bold {
+	font-family: $font-roboto;
+	font-weight: 700;
+}
+
+@mixin roboto-bold-italic {
+    @include roboto-bold;
+    font-style: italic;
+}

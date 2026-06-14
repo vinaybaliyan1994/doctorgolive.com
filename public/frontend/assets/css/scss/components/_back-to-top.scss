@@ -1,0 +1,27 @@
+.back-to-top {
+	height: rem(30);
+	width: rem(30);
+	background: $gray-extralight;
+	border-radius: 50%;
+	@include shadow;
+	opacity: 0;
+	display: block;
+	position: fixed;
+	bottom: rem(20);
+	right: rem(20);
+	z-index: 1000;
+	@include trans-pr(opacity);
+
+	img {
+		height: auto;
+		width: rem(15);
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%) rotate(180deg);
+	}
+
+	&.visible {
+		opacity: 1;
+	}
+}

@@ -1,0 +1,52 @@
+
+.btn:focus,
+[type=button]:focus {
+    outline: none;
+    outline-width: 0.0625rem;
+    outline-style: dotted;
+}
+
+.btn:not(.dropdown-toggle) {
+    @include roboto-light;
+    font-size: 14px;
+    letter-spacing: rem(2);
+}
+
+.btn-primary,
+.btn-primary:not(:disabled):not(.disabled).active,
+.btn-primary:not(:disabled):not(.disabled):active {
+    padding: rem(13) rem(30) rem(11) rem(30); 
+    background: $gray-ultradark;
+    border: none;
+    border-radius: rem(30);
+    text-decoration: none;
+    text-transform: uppercase;
+    overflow: hidden;
+    position: relative;
+    transform: perspective(1px) translateZ(0);
+
+    &::after {
+        content: "";
+        background: $gray-dark;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        transform: scaleX(0);
+        transform-origin: 50%;
+        transition: transform 0.15s $google;
+        z-index: -1;
+    }
+
+    @include hover {
+
+        &:hover {
+            background: $gray-ultradark;
+
+            &::after {
+                transform: scaleX(1);
+            }
+        }
+    }
+}

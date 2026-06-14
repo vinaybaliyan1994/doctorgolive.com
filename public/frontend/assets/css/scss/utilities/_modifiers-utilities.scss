@@ -1,0 +1,547 @@
+// Modifiers
+$browser-context: 16;
+@function rem($pixels, $context: $browser-context) {
+	@return #{$pixels/$context}rem;
+}
+
+// =============================================
+// margin and padding
+$unitpropsMarginPadding: (
+    0: 0,
+    1: rem(1),
+    2: rem(2),
+    3: rem(3),
+    5: rem(5),
+    6: rem(6),
+    7: rem(7),
+    8: rem(8),
+    9: rem(9),
+    10: rem(10),
+    15: rem(15),
+    20: rem(20),
+    25: rem(25),
+    30: rem(30),
+    35: rem(35),
+    40: rem(40),
+    45: rem(45),
+    50: rem(50),
+    55: rem(55),
+    60: rem(60),
+    65: rem(65),
+    70: rem(70),
+    75: rem(75),
+    80: rem(80),
+    85: rem(85),
+    90: rem(90),
+    95: rem(95),
+    100: rem(100),
+    105: rem(105),
+    110: rem(110),
+    115: rem(115),
+    120: rem(120),
+    125: rem(125),
+    150: rem(150),
+    175: rem(175),
+    200: rem(200),
+    250: rem(250),
+    300: rem(300),
+    350: rem(350),
+    400: rem(400),
+    450: rem(450),
+    500: rem(500),
+);
+
+@each $i in $unitpropsMarginPadding {
+    .margin-#{nth($i, 1)} {
+        margin: #{nth($i, 2)} !important;
+    }
+
+    .margin-top-#{nth($i, 1)} {
+        margin-top: #{nth($i, 2)} !important;
+    }
+
+    .margin-bottom-#{nth($i, 1)} {
+        margin-bottom: #{nth($i, 2)} !important;
+    }
+
+    .margin-top-bottom-#{nth($i, 1)} {
+        margin-top: #{nth($i, 2)} !important;
+        margin-bottom: #{nth($i, 2)} !important;
+    }
+
+    .margin-left-#{nth($i, 1)} {
+        margin-left: #{nth($i, 2)} !important;
+    }
+
+    .margin-right-#{nth($i, 1)} {
+        margin-right: #{nth($i, 2)} !important;
+    }
+
+    .margin-left-right-#{nth($i, 1)} {
+        margin-right: #{nth($i, 2)} !important;
+        margin-left: #{nth($i, 2)} !important;
+    }
+
+    .padding-#{nth($i, 1)} {
+        padding: #{nth($i, 2)} !important;
+    }
+
+    .padding-top-#{nth($i, 1)} {
+        padding-top: #{nth($i, 2)} !important;
+    }
+
+    .padding-bottom-#{nth($i, 1)} {
+        padding-bottom: #{nth($i, 2)} !important;
+    }
+
+    .padding-top-bottom-#{nth($i, 1)} {
+        padding-top: #{nth($i, 2)} !important;
+        padding-bottom: #{nth($i, 2)} !important;
+    }
+
+    .padding-left-#{nth($i, 1)} {
+        padding-left: #{nth($i, 2)} !important;
+    }
+
+    .padding-right-#{nth($i, 1)} {
+        padding-right: #{nth($i, 2)} !important;
+    }
+
+    .padding-left-right-#{nth($i, 1)} {
+        padding-left: #{nth($i, 2)} !important;
+        padding-right: #{nth($i, 2)} !important;
+    }
+}
+
+@media (max-width: 991px) {
+    
+    @each $i in $unitpropsMarginPadding {
+        .tb-margin-#{nth($i, 1)} {
+            margin: #{nth($i, 2)} !important;
+        }
+
+        .tb-margin-top-#{nth($i, 1)} {
+            margin-top: #{nth($i, 2)} !important;
+        }
+
+        .tb-margin-bottom-#{nth($i, 1)} {
+            margin-bottom: #{nth($i, 2)} !important;
+        }
+
+        .tb-margin-top-bottom-#{nth($i, 1)} {
+            margin-top: #{nth($i, 2)} !important;
+            margin-bottom: #{nth($i, 2)} !important;
+        }
+
+        .tb-margin-left-#{nth($i, 1)} {
+            margin-left: #{nth($i, 2)} !important;
+        }
+
+        .tb-margin-right-#{nth($i, 1)} {
+            margin-right: #{nth($i, 2)} !important;
+        }
+
+        .tb-margin-left-right-#{nth($i, 1)} {
+            margin-right: #{nth($i, 2)} !important;
+            margin-left: #{nth($i, 2)} !important;
+        }
+
+        .tb-padding-#{nth($i, 1)} {
+            padding: #{nth($i, 2)} !important;
+        }
+
+        .tb-padding-top-#{nth($i, 1)} {
+            padding-top: #{nth($i, 2)} !important;
+        }
+
+        .tb-padding-bottom-#{nth($i, 1)} {
+            padding-bottom: #{nth($i, 2)} !important;
+        }
+
+        .tb-padding-top-bottom-#{nth($i, 1)} {
+            padding-top: #{nth($i, 2)} !important;
+            padding-bottom: #{nth($i, 2)} !important;
+        }
+
+        .tb-padding-left-#{nth($i, 1)} {
+            padding-left: #{nth($i, 2)} !important;
+        }
+
+        .tb-padding-right-#{nth($i, 1)} {
+            padding-right: #{nth($i, 2)} !important;
+        }
+
+        .tb-padding-left-right-#{nth($i, 1)} {
+            padding-left: #{nth($i, 2)} !important;
+            padding-right: #{nth($i, 2)} !important;
+        }
+    }
+}
+
+@media (max-width: 767px) {
+    
+    @each $i in $unitpropsMarginPadding {
+        .ph-margin-#{nth($i, 1)} {
+            margin: #{nth($i, 2)} !important;
+        }
+
+        .ph-margin-top-#{nth($i, 1)} {
+            margin-top: #{nth($i, 2)} !important;
+        }
+
+        .ph-margin-bottom-#{nth($i, 1)} {
+            margin-bottom: #{nth($i, 2)} !important;
+        }
+
+        .ph-margin-top-bottom-#{nth($i, 1)} {
+            margin-top: #{nth($i, 2)} !important;
+            margin-bottom: #{nth($i, 2)} !important;
+        }
+
+        .ph-margin-left-#{nth($i, 1)} {
+            margin-left: #{nth($i, 2)} !important;
+        }
+
+        .ph-margin-right-#{nth($i, 1)} {
+            margin-right: #{nth($i, 2)} !important;
+        }
+
+        .ph-margin-left-right-#{nth($i, 1)} {
+            margin-right: #{nth($i, 2)} !important;
+            margin-left: #{nth($i, 2)} !important;
+        }
+
+        .ph-padding-#{nth($i, 1)} {
+            padding: #{nth($i, 2)} !important;
+        }
+
+        .ph-padding-top-#{nth($i, 1)} {
+            padding-top: #{nth($i, 2)} !important;
+        }
+
+        .ph-padding-bottom-#{nth($i, 1)} {
+            padding-bottom: #{nth($i, 2)} !important;
+        }
+
+        .ph-padding-top-bottom-#{nth($i, 1)} {
+            padding-top: #{nth($i, 2)} !important;
+            padding-bottom: #{nth($i, 2)} !important;
+        }
+
+        .ph-padding-left-#{nth($i, 1)} {
+            padding-left: #{nth($i, 2)} !important;
+        }
+
+        .ph-padding-right-#{nth($i, 1)} {
+            padding-right: #{nth($i, 2)} !important;
+        }
+
+        .ph-padding-left-right-#{nth($i, 1)} {
+            padding-left: #{nth($i, 2)} !important;
+            padding-right: #{nth($i, 2)} !important;
+        }
+    }
+}
+
+// =============================================
+// Z-Index position
+$unitpropsZIndex: (
+    1: 1,
+    2: 2,
+    3: 3,
+    4: 4,
+    5: 5,
+    6: 6,
+    7: 7,
+    8: 8,
+    9: 9,
+    10: 10,
+    11: 11,
+    12: 12,
+    13: 13,
+    14: 14,
+    15: 15,
+    16: 16,
+    17: 17,
+    18: 18,
+    19: 19,
+    20: 20,
+    40: 40,
+    60: 60,
+    80: 80,
+    100: 100,
+);
+
+@each $i in $unitpropsZIndex {
+    .z-index-#{nth($i, 1)} {
+        position: relative;
+        z-index: #{nth($i, 2)};
+    }
+}
+
+@media (max-width: 991px) {
+
+    @each $i in $unitpropsZIndex {
+        .m-z-index-#{nth($i, 1)} {
+            position: relative;
+            z-index: #{nth($i, 2)} !important;
+        }
+    }
+}
+
+// =============================================
+// border radius
+$unitpropsBorderRadius: (
+    1: 1px,    
+    2: 2px,
+    3: 3px,
+    4: 4px,
+    5: 5px,
+    6: 6px,
+    7: 7px,
+    8: 8px,
+    9: 9px,
+    10: 10px,
+    11: 11px,
+    12: 12px,
+    13: 13px,
+    14: 14px,
+    15: 15px,
+    16: 16px,
+    17: 17px,
+    18: 18px,
+    19: 19px,
+    20: 20px,
+    30: 30px,
+    40: 40px,
+    50: 50px,
+    60: 60px,
+    70: 70px,
+    80: 80px,
+    90: 90px,
+    100: 100px,
+);
+
+@each $i in $unitpropsBorderRadius {
+    .border-radius-#{nth($i, 1)} {
+        border-radius: #{nth($i, 2)};
+    }
+
+    .border-radius-topleft-#{nth($i, 1)} {
+        border-top-left-radius: #{nth($i, 2)};
+    }
+
+    .border-radius-topright-#{nth($i, 1)} {
+        border-top-right-radius: #{nth($i, 2)};
+    }
+
+    .border-radius-bottomleft-#{nth($i, 1)} {
+        border-bottom-left-radius: #{nth($i, 2)};
+    }
+
+    .border-radius-bottomright-#{nth($i, 1)} {
+        border-bottom-right-radius: #{nth($i, 2)};
+    }
+}
+
+.border-radius-circle {
+    border-radius: 50%;
+}
+
+@media (max-width: 991px) {
+    
+    @each $i in $unitpropsBorderRadius {
+        .m-border-radius-#{nth($i, 1)} {
+            border-radius: #{nth($i, 2)};
+        }
+
+        .m-border-radius-topleft-#{nth($i, 1)} {
+            border-top-left-radius: #{nth($i, 2)};
+        }
+
+        .m-border-radius-topright-#{nth($i, 1)} {
+            border-top-right-radius: #{nth($i, 2)};
+        }
+
+        .m-border-radius-bottomleft-#{nth($i, 1)} {
+            border-bottom-left-radius: #{nth($i, 2)};
+        }
+
+        .m-border-radius-bottomright-#{nth($i, 1)} {
+            border-bottom-right-radius: #{nth($i, 2)};
+        }
+    }
+
+    .m-border-radius-circle {
+        border-radius: 50%;
+    }
+}
+
+// Borders
+// =============================================
+.border {
+	border-style: solid;
+	border-width: 1px;
+	border-color: #ccc !important;
+}
+
+.border-top {
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-color: #ccc !important;
+}
+
+.border-bottom {
+	border-bottom-style: solid;
+	border-bottom-width: 1px;
+	border-color: #ccc !important;
+}
+
+.border-left {
+	border-left-style: solid;
+	border-left-width: 1px;
+	border-color: #ccc !important;
+}
+
+.border-right {
+	border-right-style: solid;
+	border-right-width: 1px;
+	border-color: #ccc !important;
+}
+
+@media (max-width: 991px) {
+
+    .border,
+    .border-top,
+    .border-bottom,
+    .border-left,
+    .border-right,
+    .ph-border,
+    .ph-border-top,
+    .ph-border-bottom,
+    .ph-border-left,
+    .ph-border-right {
+        border: none !important;
+    }
+
+    .tb-border {
+        border-style: solid !important;
+        border-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .tb-border-top {
+        border-top-style: solid !important;
+        border-top-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .tb-border-bottom {
+        border-bottom-style: solid !important;
+        border-bottom-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .tb-border-left {
+        border-left-style: solid !important;
+        border-left-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .tb-border-right {
+        border-right-style: solid !important;
+        border-right-width: 1px !important;
+        border-color: #ccc !important;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .border,
+    .border-top,
+    .border-bottom,
+    .border-left,
+    .border-right,
+    .tb-border,
+    .tb-border-top,
+    .tb-border-bottom,
+    .tb-border-left,
+    .tb-border-right {
+        border: none !important;
+    }
+
+    .ph-border {
+        border-style: solid !important;
+        border-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .ph-border-top {
+        border-top-style: solid !important;
+        border-top-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .ph-border-bottom {
+        border-bottom-style: solid !important;
+        border-bottom-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .ph-border-left {
+        border-left-style: solid !important;
+        border-left-width: 1px !important;
+        border-color: #ccc !important;
+    }
+    
+    .ph-border-right {
+        border-right-style: solid !important;
+        border-right-width: 1px !important;
+        border-color: #ccc !important;
+    }
+}
+
+// Extras
+// =============================================
+.center-vert {
+	@include center-vert;
+}
+
+.center-horz {
+	@include center-horz;
+}
+
+.center-both {
+	@include center-both;
+}
+
+.overflow-hidden {
+	overflow: hidden;
+}
+
+.desktop-only {
+    display: block;
+
+    @media (max-width: 991px) {
+        display: none;
+    }
+}
+
+.mobile-only {
+    display: none;
+
+    @media (max-width: 991px) {
+        display: block;
+    }
+}
+
+.no-underline {
+    text-decoration: none;
+
+    &:hover {
+
+        @include hover {
+            text-decoration: underline;
+        }
+    }
+}
